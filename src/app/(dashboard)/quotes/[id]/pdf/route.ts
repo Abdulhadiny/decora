@@ -222,16 +222,16 @@ function QuoteDocument({
       React.createElement(
         View,
         { style: styles.header },
-        React.createElement(Text, { style: styles.businessName }, "A&S Decorations"),
+        React.createElement(Text, { style: styles.businessName }, "RentFlow"),
         React.createElement(
           Text,
           { style: styles.businessDetail },
-          "Kano, Nigeria"
+          "123 Rental Way, Your City"
         ),
         React.createElement(
           Text,
           { style: styles.businessDetail },
-          "Phone: 08012345678"
+          "Phone: +000 000 0000"
         ),
       ),
       // Quote info row
@@ -423,7 +423,7 @@ function QuoteDocument({
       React.createElement(
         Text,
         { style: styles.footer },
-        "A&S Decorations - Thank you for your business!"
+        "RentFlow - Thank you for your business!"
       ),
     ),
   );

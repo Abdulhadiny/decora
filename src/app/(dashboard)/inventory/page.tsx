@@ -77,7 +77,7 @@ export default async function InventoryPage({
             Inventory
           </h1>
           <p className="text-sm text-muted-foreground">
-            Manage your decoration items and equipment
+            Manage your rental items and equipment
           </p>
         </div>
         <Button render={<Link href="/inventory/new" />}>

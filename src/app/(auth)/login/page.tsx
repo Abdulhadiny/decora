@@ -66,7 +66,7 @@ export default function LoginPage() {
         <div className="relative z-10 space-y-4">
           <div>
             <h1 className="font-heading text-4xl font-normal leading-tight text-sidebar-foreground">
-              A&amp;S<br />Decorations
+              RentFlow
             </h1>
             <p className="mt-3 text-sm font-medium text-sidebar-foreground/40 uppercase tracking-widest">
               Event Management System
@@ -88,7 +88,7 @@ export default function LoginPage() {
         {/* Footer */}
         <div className="relative z-10">
           <p className="text-xs text-sidebar-foreground/25">
-            &copy; {new Date().getFullYear()} A&amp;S Decorations, Kano.
+            &copy; {new Date().getFullYear()} RentFlow.
           </p>
         </div>
       </div>
@@ -101,7 +101,7 @@ export default function LoginPage() {
             <Sparkles className="h-5 w-5 text-primary-foreground" />
           </div>
           <h1 className="font-heading text-2xl font-normal text-foreground">
-            A&amp;S Decorations
+            RentFlow
           </h1>
         </div>
 

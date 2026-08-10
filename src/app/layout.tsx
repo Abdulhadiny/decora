@@ -26,11 +26,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "A&S Decorations",
-    template: "%s | A&S Decorations",
+    default: "RentFlow",
+    template: "%s | RentFlow",
   },
   description:
-    "Event decoration management system for A&S Decorations, Kano.",
+    "Event-rental operations management system.",
 };
 
 export default function RootLayout({

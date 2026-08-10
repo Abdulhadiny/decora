@@ -64,7 +64,7 @@ export default async function ConfigurationPage() {
               <Input 
                 id="company_name" 
                 name="company_name"
-                defaultValue={getConfig("company_name", "A&S Decorations")} 
+                defaultValue={getConfig("company_name", "RentFlow")}
                 className="bg-muted border-border text-foreground"
               />
             </div>

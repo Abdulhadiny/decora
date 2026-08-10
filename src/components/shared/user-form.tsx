@@ -113,7 +113,7 @@ export function UserForm({ initialData, roles, locations }: UserFormProps) {
           <Input 
             id="email" 
             type="email"
-            placeholder="john@asdeco.com" 
+            placeholder="john@example.com"
             className="bg-muted border-border text-foreground placeholder:text-muted-foreground/70"
             {...register("email")} 
           />

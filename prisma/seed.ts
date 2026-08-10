@@ -12,7 +12,7 @@ async function main() {
     : new PrismaPg({ connectionString: url });
   const prisma = new PrismaClient({ adapter });
 
-  console.log("Seeding as-deco database...\n");
+  console.log("Seeding database...\n");
 
   // ─── 1. LOCATION ────────────────────────────────
   const location = await prisma.location.upsert({
@@ -144,14 +144,14 @@ async function main() {
   // ─── 6. USERS ────────────────────────────────────
   const passwordHash = await bcrypt.hash("DefaultPass#123", 12);
   const adminUser = await prisma.user.upsert({
-    where: { email: "admin@asdeco.com" },
+    where: { email: "admin@rentflow.app" },
     update: {
       roleId: "admin-role",
       locationId: "main-warehouse",
     },
     create: {
       name: "System Admin",
-      email: "admin@asdeco.com",
+      email: "admin@rentflow.app",
       passwordHash,
       roleId: "admin-role",
       locationId: "main-warehouse",
@@ -161,14 +161,14 @@ async function main() {
 
   const superAdminHash = await bcrypt.hash("DefaultPass#123", 12);
   const superAdminUser = await prisma.user.upsert({
-    where: { email: "superadmin@asdeco.com" },
+    where: { email: "superadmin@rentflow.app" },
     update: {
       roleId: "super-admin-role",
       locationId: "main-warehouse",
     },
     create: {
       name: "Super Admin",
-      email: "superadmin@asdeco.com",
+      email: "superadmin@rentflow.app",
       passwordHash: superAdminHash,
       roleId: "super-admin-role",
       locationId: "main-warehouse",
@@ -178,7 +178,7 @@ async function main() {
 
   // ─── 7. SYSTEM CONFIGS ───────────────────────────
   const configsData = [
-    { key: "company_name", value: "A&S Decorations", description: "Business Name" },
+    { key: "company_name", value: "RentFlow", description: "Business Name" },
     { key: "currency", value: "NGN", description: "System Currency" },
     { key: "currency_symbol", value: "₦", description: "Currency Symbol" },
     { key: "tax_rate", value: 0.075, description: "VAT Rate (7.5%)" },

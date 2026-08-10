@@ -19,7 +19,7 @@ interface InventoryParams {
 }
 
 /**
- * High-level engine for managing inventory stock and transactions for as-deco.
+ * High-level engine for managing inventory stock and transactions.
  */
 export const InventoryEngine = {
   /**
